@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+data/citibike_zip/
+data/citibike_csv/
+data/citibike_parquet/
+outputs/trips_*.npz
+outputs/flow_how.npz
+spark_tmp/

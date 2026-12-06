@@ -1,0 +1,9 @@
+pyspark==3.5.*
+pyarrow
+pandas
+numpy
+numba
+statsmodels
+scipy
+matplotlib
+requests

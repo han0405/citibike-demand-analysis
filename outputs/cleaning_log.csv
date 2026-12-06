@@ -1,0 +1,6 @@
+rule,rows_before,rows_after,removed
+C1 drop duplicate ride_id,45384105,45383593,512
+C2 keep started_at in 2025-10-01..2026-09-30,45383593,45382954,639
+C3 drop duration < 60 s,45382954,45382463,491
+C4 drop duration > 24 h,45382463,45372217,10246
+"C5 keep member_casual in {member, casual}",45372217,45372217,0

@@ -1,0 +1,98 @@
+{
+ "facts": {
+  "data": "45,372,217 Citi Bike trips, 2025-10-01 to 2026-09-30, joined with NOAA Central Park daily weather",
+  "rain_effect_vs_dry_day_member_pct": {
+   "0.1-5 mm": -13,
+   "5-15 mm": -19,
+   ">15 mm": -47
+  },
+  "rain_effect_vs_dry_day_casual_pct": {
+   "0.1-5 mm": -19,
+   "5-15 mm": -33,
+   ">15 mm": -58
+  },
+  "rain_effect_95ci_member_pct": {
+   "0.1-5 mm": "-20 to -6",
+   "5-15 mm": "-26 to -12",
+   ">15 mm": "-55 to -38"
+  },
+  "rain_effect_95ci_casual_pct": {
+   "0.1-5 mm": "-27 to -10",
+   "5-15 mm": "-41 to -24",
+   ">15 mm": "-66 to -48"
+  },
+  "snow_on_ground_effect_pct": {
+   "member": -41,
+   "casual": -42
+  },
+  "heldout_mape_may_oct_pct": {
+   "member": {
+    "calendar_only": 18.6,
+    "with_weather": 10.3
+   },
+   "casual": {
+    "calendar_only": 35.4,
+    "with_weather": 15.7
+   }
+  },
+  "heldout_mape_nov_apr_pct": {
+   "member": {
+    "calendar_only": 81.4,
+    "with_weather": 51.8
+   },
+   "casual": {
+    "calendar_only": 98.9,
+    "with_weather": 43.1
+   }
+  },
+  "rain_days_in_bins": {
+   "dry": 226,
+   "0.1-5 mm": 80,
+   "5-15 mm": 35,
+   ">15 mm": 24
+  },
+  "station_am_net_outflow_month_to_month_spearman_median": 0.93,
+  "top50_deficit_stations_repeating_next_month_median": 39,
+  "top5_deficit_stations_net_bikes_lost_per_weekday_7_to_10am": [
+   [
+    "W 43 St & 10 Ave",
+    58.2
+   ],
+   [
+    "E 10 St & Ave A",
+    45.3
+   ],
+   [
+    "Riverside Blvd & W 67 St",
+    43.7
+   ],
+   [
+    "W 44 St & 11 Ave",
+    43.0
+   ],
+   [
+    "FDR Drive & E 35 St",
+    42.3
+   ]
+  ],
+  "stations_losing_over_10_bikes_per_weekday_morning": 200
+ },
+ "questions": [
+  "Which rider group is more sensitive to heavy rain (>15 mm), and by how much?",
+  "Does adding weather improve the held-out forecast, and where does the model still fail?",
+  "Which stations should a rebalancing crew target first on weekday mornings, and how stable is that list?"
+ ],
+ "prompt": "Fact sheet (JSON):\n{\n \"data\": \"45,372,217 Citi Bike trips, 2025-10-01 to 2026-09-30, joined with NOAA Central Park daily weather\",\n \"rain_effect_vs_dry_day_member_pct\": {\n  \"0.1-5 mm\": -13,\n  \"5-15 mm\": -19,\n  \">15 mm\": -47\n },\n \"rain_effect_vs_dry_day_casual_pct\": {\n  \"0.1-5 mm\": -19,\n  \"5-15 mm\": -33,\n  \">15 mm\": -58\n },\n \"rain_effect_95ci_member_pct\": {\n  \"0.1-5 mm\": \"-20 to -6\",\n  \"5-15 mm\": \"-26 to -12\",\n  \">15 mm\": \"-55 to -38\"\n },\n \"rain_effect_95ci_casual_pct\": {\n  \"0.1-5 mm\": \"-27 to -10\",\n  \"5-15 mm\": \"-41 to -24\",\n  \">15 mm\": \"-66 to -48\"\n },\n \"snow_on_ground_effect_pct\": {\n  \"member\": -41,\n  \"casual\": -42\n },\n \"heldout_mape_may_oct_pct\": {\n  \"member\": {\n   \"calendar_only\": 18.6,\n   \"with_weather\": 10.3\n  },\n  \"casual\": {\n   \"calendar_only\": 35.4,\n   \"with_weather\": 15.7\n  }\n },\n \"heldout_mape_nov_apr_pct\": {\n  \"member\": {\n   \"calendar_only\": 81.4,\n   \"with_weather\": 51.8\n  },\n  \"casual\": {\n   \"calendar_only\": 98.9,\n   \"with_weather\": 43.1\n  }\n },\n \"rain_days_in_bins\": {\n  \"dry\": 226,\n  \"0.1-5 mm\": 80,\n  \"5-15 mm\": 35,\n  \">15 mm\": 24\n },\n \"station_am_net_outflow_month_to_month_spearman_median\": 0.93,\n \"top50_deficit_stations_repeating_next_month_median\": 39,\n \"top5_deficit_stations_net_bikes_lost_per_weekday_7_to_10am\": [\n  [\n   \"W 43 St & 10 Ave\",\n   58.2\n  ],\n  [\n   \"E 10 St & Ave A\",\n   45.3\n  ],\n  [\n   \"Riverside Blvd & W 67 St\",\n   43.7\n  ],\n  [\n   \"W 44 St & 11 Ave\",\n   43.0\n  ],\n  [\n   \"FDR Drive & E 35 St\",\n   42.3\n  ]\n ],\n \"stations_losing_over_10_bikes_per_weekday_morning\": 200\n}\n\nTask 1: write a 4-sentence executive summary.\nTask 2: answer each question in at most 2 sentences.\nQ1. Which rider group is more sensitive to heavy rain (>15 mm), and by how much?\nQ2. Does adding weather improve the held-out forecast, and where does the model still fail?\nQ3. Which stations should a rebalancing crew target first on weekday mornings, and how stable is that list?",
+ "gemini-3.5-flash-lite": {
+  "text": "### Task 1: Executive Summary\nCovering the period from October 1, 2025, to September 30, 2026, the dataset analyzes 45,372,217 Citi Bike trips combined with NOAA Central Park daily weather. Weather conditions heavily impact ridership, with casual riders consistently experiencing steeper percentage drops during rain than members. Incorporating weather variables significantly improves forecasting accuracy across all months, though winter months retain high prediction errors. Additionally, operations face significant morning commute deficits, with 200 stations losing over 10 bikes per weekday morning.\n\n---\n\n### Task 2: Questions and Answers\n\n**Q1. Which rider group is more sensitive to heavy rain (>15 mm), and by how much?**\nCasual riders are more sensitive to heavy rain (>15 mm), experiencing a 58% decrease compared to dry days, while members see a 47% decrease. (The 95% confidence intervals are -66% to -48% for casual riders and -55% to -38% for members.)\n\n**Q2. Does adding weather improve the held-out forecast, and where does the model still fail?**\nYes, adding weather improves held-out forecast accuracy by lowering MAPE across all periods (May–October and November–April for both members and casual riders). However, the model still fails heavily in the November–April period, where MAPE remains high at 51.8% for members and 43.1% for casual riders (even with weather).\n\n**Q3. Which stations should a rebalancing crew target first on weekday mornings, and how stable is that list?**\nA rebalancing crew should first target the top deficit stations losing the most bikes per weekday morning from 7 to 10 AM, led by W 43 St & 10 Ave (58.2 bikes lost), E 10 St & Ave A (45.3), Riverside Blvd & W 67 St (43.7), W 44 St & 11 Ave (43.0), and FDR Drive & E 35 St (42.3). This list is moderately stable, supported by a month-to-month Spearman median of 0.93 for station AM net outflow, though a median of 39 out of the top 50 deficit stations repeat the next month.",
+  "seconds": 2.011628899999778,
+  "numbers": 32,
+  "unsupported": []
+ },
+ "qwen2.5-1.5b-q4_k_m (local)": {
+  "text": "Task 1: Executive Summary:\nCiti Bike operations managers can expect a significant drop in usage during heavy rainfall events, with a 47% reduction in member trips and a 58% reduction in casual trips compared to dry days. Adding weather data to the forecast improves the held-out accuracy for both member and casual riders, but there are still areas where the model struggles, particularly during snowfall and on certain stations.\n\nTask 2: Answers:\nQ1. Casual riders are more sensitive to heavy rain (>15 mm) with a 58% reduction in trips compared to dry days.\nQ2. Adding weather data improves the held-out forecast for both member and casual riders, but there are still areas where the model struggles, particularly during snowfall and on certain stations.\nQ3. The list of stations to target for a rebalancing crew on weekday mornings includes W 43 St & 10 Ave, E 10 St & Ave A, Riverside Blvd & W 67 St, W 44 St & 11 Ave, and FDR Drive & E 35 St. This list is relatively stable, with only minor fluctuations in the number of stations losing over 10 bikes per weekday morning.",
+  "seconds": 2.4280928000007407,
+  "numbers": 12,
+  "unsupported": []
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "schema": [
+  [
+   "ride_id",
+   "string"
+  ],
+  [
+   "rideable_type",
+   "string"
+  ],
+  [
+   "started_at",
+   "timestamp_ntz"
+  ],
+  [
+   "ended_at",
+   "timestamp_ntz"
+  ],
+  [
+   "start_station_name",
+   "string"
+  ],
+  [
+   "start_station_id",
+   "string"
+  ],
+  [
+   "end_station_name",
+   "string"
+  ],
+  [
+   "end_station_id",
+   "string"
+  ],
+  [
+   "start_lat",
+   "double"
+  ],
+  [
+   "start_lng",
+   "double"
+  ],
+  [
+   "end_lat",
+   "double"
+  ],
+  [
+   "end_lng",
+   "double"
+  ],
+  [
+   "member_casual",
+   "string"
+  ]
+ ],
+ "n_raw": 45384105,
+ "n_columns": 13,
+ "nulls": {
+  "ride_id": 0,
+  "rideable_type": 0,
+  "started_at": 0,
+  "ended_at": 0,
+  "start_station_name": 26120,
+  "start_station_id": 26120,
+  "end_station_name": 120519,
+  "end_station_id": 134106,
+  "start_lat": 26120,
+  "start_lng": 26120,
+  "end_lat": 133781,
+  "end_lng": 133781,
+  "member_casual": 0
+ },
+ "time_range": {
+  "min_start": "2025-09-30 02:10:54.819000",
+  "max_start": "2026-09-30 23:58:16.821000",
+  "min_end": "2025-10-01 00:00:04.300000",
+  "max_end": "2026-09-30 23:59:59.555000"
+ },
+ "duplicate_ride_id_rows": 512,
+ "checks": {
+  "dur_le_0s": 482,
+  "dur_lt_60s": 491,
+  "dur_gt_3h": 50063,
+  "dur_gt_24h": 10284,
+  "same_station_lt_60s": 20,
+  "start_outside_window": 639,
+  "start_outside_nyc_box": 25
+ },
+ "duration_quantiles_s": {
+  "p0.1": 63.768,
+  "p1": 88.955,
+  "p5": 150.226,
+  "p25": 319.587,
+  "p50": 542.441,
+  "p75": 928.778,
+  "p95": 1964.677,
+  "p99": 3484.209,
+  "p99.9": 10109.734
+ },
+ "rows_per_file_month": {
+  "202510": 4731900,
+  "202511": 3417052,
+  "202512": 2091620,
+  "202601": 1816391,
+  "202602": 1219444,
+  "202603": 2945753,
+  "202604": 3860371,
+  "202605": 4694878,
+  "202606": 5384468,
+  "202607": 4993137,
+  "202608": 5246236,
+  "202609": 4982855
+ },
+ "rideable_type_counts": {
+  "classic_bike": 12563162,
+  "electric_bike": 32820943
+ },
+ "member_casual_counts": {
+  "casual": 7872344,
+  "member": 37511761
+ },
+ "before_sample": [
+  {
+   "ride_id": "000001341D2B7113",
+   "rideable_type": "electric_bike",
+   "started_at": "2025-12-08 10:12:27.181000",
+   "ended_at": "2025-12-08 10:17:33.886000",
+   "start_station_name": "Meserole Ave & Manhattan Ave",
+   "start_station_id": "5666.04",
+   "end_station_name": "N 6 St & Bedford Ave",
+   "end_station_id": "5379.1",
+   "start_lat": 40.72708584,
+   "start_lng": -73.95299117,
+   "end_lat": 40.71745169,
+   "end_lng": -73.95850939,
+   "member_casual": "member"
+  },
+  {
+   "ride_id": "00000184764A7285",
+   "rideable_type": "classic_bike",
+   "started_at": "2025-11-15 18:13:47.417000",
+   "ended_at": "2025-11-15 18:35:04.422000",
+   "start_station_name": "3 Ave & E 100 St",
+   "start_station_id": "7414.17",
+   "end_station_name": "E 63 St & 3 Ave",
+   "end_station_id": "6830.02",
+   "start_lat": 40.7877214,
+   "start_lng": -73.94728331,
+   "end_lat": 40.763954,
+   "end_lng": -73.9646,
+   "member_casual": "member"
+  },
+  {
+   "ride_id": "000002704EB7FDCD",
+   "rideable_type": "electric_bike",
+   "started_at": "2025-12-15 07:22:41.591000",
+   "ended_at": "2025-12-15 07:30:09.354000",
+   "start_station_name": "Central Park W & W 68 St",
+   "start_station_id": "7079.06",
+   "end_station_name": "E 48 St & 5 Ave",
+   "end_station_id": "6626.01",
+   "start_lat": 40.7734066,
+   "start_lng": -73.97782542,
+   "end_lat": 40.75724567911726,
+   "end_lng": -73.97805914282799,
+   "member_casual": "member"
+  }
+ ],
+ "t_profile_s": 185.5104930000016
+}

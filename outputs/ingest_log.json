@@ -1,0 +1,62 @@
+{
+ "202510": {
+  "csv_files": 5,
+  "rows": 4731900,
+  "seconds": 5.4
+ },
+ "202511": {
+  "csv_files": 4,
+  "rows": 3417052,
+  "seconds": 4.9
+ },
+ "202512": {
+  "csv_files": 3,
+  "rows": 2091620,
+  "seconds": 4.9
+ },
+ "202601": {
+  "csv_files": 2,
+  "rows": 1816391,
+  "seconds": 4.2
+ },
+ "202602": {
+  "csv_files": 2,
+  "rows": 1219444,
+  "seconds": 1.7
+ },
+ "202603": {
+  "csv_files": 3,
+  "rows": 2945753,
+  "seconds": 5.3
+ },
+ "202604": {
+  "csv_files": 4,
+  "rows": 3860371,
+  "seconds": 8.8
+ },
+ "202605": {
+  "csv_files": 5,
+  "rows": 4694878,
+  "seconds": 10.6
+ },
+ "202606": {
+  "csv_files": 6,
+  "rows": 5384468,
+  "seconds": 12.2
+ },
+ "202607": {
+  "csv_files": 5,
+  "rows": 4993137,
+  "seconds": 11.4
+ },
+ "202608": {
+  "csv_files": 6,
+  "rows": 5246236,
+  "seconds": 11.8
+ },
+ "202609": {
+  "csv_files": 5,
+  "rows": 4982855,
+  "seconds": 11.5
+ }
+}

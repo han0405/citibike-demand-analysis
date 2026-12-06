@@ -1,0 +1,12 @@
+{
+ "n_trips": 45226169,
+ "n_bins": 441840,
+ "threads": 256,
+ "blocks": 1152,
+ "t_np_add_at": 0.5869625000013912,
+ "t_np_bincount": 0.6495040000008885,
+ "t_gpu_incl_transfer": 0.12925750000067637,
+ "t_gpu_kernel": 0.004002199999376899,
+ "identical": true,
+ "input_mb": 724
+}
